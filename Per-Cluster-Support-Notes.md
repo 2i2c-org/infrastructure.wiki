@@ -6,5 +6,5 @@ This page is primarily for **Support Stewards** to leave running notes about spe
 
 We are currently responsible for helping them manage images.
 
-Production hub image bumps are also done via config in this repository, and *not* the configurator. This is due to pre-puller hooks being enabled. The utoronto default production image is large, and the pre-puller provides a much startup experience for this larger hub as users don't have to wait for this big image to pull when a new node is spawned.
+Production hub image bumps are also done via config in this repository, and *not* the configurator. This is due to pre-puller hooks being enabled. The utoronto default production image is large, and the pre-puller provides a much startup experience for this larger hub as users don't have to wait for this big image to pull when a new node is spawned. The configurator can still be used for *staging* environments, to test out new images.
 
