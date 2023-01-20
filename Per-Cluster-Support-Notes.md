@@ -1,4 +1,4 @@
-This page is an unstructured list of notes about specialized configuration for we maintain.
+This page is primarily for **Support Stewards** to leave running notes about specific clusters we maintain. It's unstructured, so edit as you wish. Instead of leaving a note about a decision just in a freshdesk ticket, we'll summarize it here. 
 
 # University of Toronto (`utoronto`)
 
