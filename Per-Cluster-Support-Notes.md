@@ -2,6 +2,10 @@ This page is primarily for **Support Stewards** to leave running notes about spe
 
 # University of Toronto (`utoronto`)
 
+## User server naming
+
+The utoronto hub uses UUID for user servers. If a support ticket for a particular user comes in the Support Steward explicitly ask them for the username, found on the top right in [jupyter.utoronto.ca/hub/home](http://jupyter.utoronto.ca/hub/home).
+
 ## Image management
 
 We are currently responsible for helping them manage images.
