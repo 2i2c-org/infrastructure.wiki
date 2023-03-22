@@ -15,3 +15,7 @@ In general, Nathan (Academic) & Jeremy (IT) (you should find their utoronto.ca e
 ## Exam support
 
 Our contract also allows for them to pay us for dedicated support during exams - see https://github.com/2i2c-org/infrastructure/issues/1905
+
+# CloudBank Hubs
+
+These are run in partnership with CloudBank and UC Berkeley, serving community colleges in California and [HBCUs](https://en.wikipedia.org/wiki/Historically_black_colleges_and_universities). The funding / cloud credits is provided via an NSF grant. Sean Morris from UC Berkeley acts as a first point of support, although 2i2c engineers also provide support.
