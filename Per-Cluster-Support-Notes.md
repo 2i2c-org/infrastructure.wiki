@@ -23,3 +23,11 @@ Our contract also allows for them to pay us for dedicated support during exams -
 # CloudBank Hubs
 
 These are run in partnership with CloudBank and UC Berkeley, serving community colleges in California and [HBCUs](https://en.wikipedia.org/wiki/Historically_black_colleges_and_universities). The funding / cloud credits is provided via an NSF grant. Sean Morris from UC Berkeley acts as a first point of support, although 2i2c engineers also provide support.
+
+# Jupyter Meets the Eart
+
+## Image Management
+
+2i2c staff are responsible for maintaining the image.
+
+It currently lives in https://github.com/pangeo-data/jupyter-earth but there are plans to migrate it to the 2i2c GitHub org https://github.com/pangeo-data/jupyter-earth/issues/167
