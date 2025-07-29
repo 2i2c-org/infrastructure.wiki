@@ -1,1 +1,0 @@
-Some clusters require resources like logos that are not trivially public-facing. We can use a GitHub Wiki to store these artifacts.
